@@ -94,7 +94,7 @@ MONO = {"black": "#000000", "white": "#FFFFFF"}
 class ApexPetroPro:
     slug, name = "apexpetropro", "ApexPetroPro"
     variants = ["colour", "reverse", "flat", "black", "white"]
-    tagline = "PETROL STATION MANAGEMENT"
+    tagline = "FUEL STATION MANAGEMENT"
     hero = {"bg": "#0B1F3A", "variant": "reverse"}
     tile = {"bg": "#FFFFFF", "variant": "colour"}
     light_bg, dark_bg = "#FFFFFF", "#0B1F3A"
